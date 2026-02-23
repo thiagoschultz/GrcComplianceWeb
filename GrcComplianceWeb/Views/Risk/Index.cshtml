@@ -1,0 +1,17 @@
+﻿<h2>Lista de Riscos</h2>
+
+<a href="/Risk/Create">Novo Risco</a>
+
+<table>
+    <tr>
+        <th>Título</th>
+        <th>Nível</th>
+    </tr>
+    @foreach (var item in Model)
+    {
+        <tr>
+            <td>@item.Title</td>
+            <td>@item.Level</td>
+        </tr>
+    }
+</table>

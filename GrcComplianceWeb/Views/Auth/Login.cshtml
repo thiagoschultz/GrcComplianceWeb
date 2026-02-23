@@ -1,0 +1,13 @@
+﻿<form method="post">
+    <h2>Login GRC</h2>
+
+    <input type="text" name="username" placeholder="Usuário" required />
+    <input type="password" name="password" placeholder="Senha" required />
+
+    <button type="submit">Entrar</button>
+
+    @if (ViewBag.Error != null)
+    {
+        <p style="color:red">@ViewBag.Error</p>
+    }
+</form>
